@@ -1,0 +1,37 @@
+.navContainer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--bg-surface-elevated);
+  border-top: 1px solid var(--border-color);
+  padding-bottom: env(safe-area-inset-bottom);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: calc(64px + env(safe-area-inset-bottom));
+  z-index: 1000;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  color: var(--text-secondary);
+  font-size: 10px;
+  gap: 4px;
+  height: 100%;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.navItem.active {
+  color: var(--accent-primary);
+  transform: scale(1.05);
+}
+
+.icon {
+  margin-bottom: 2px;
+}

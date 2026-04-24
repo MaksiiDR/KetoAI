@@ -1,0 +1,170 @@
+.container {
+  padding: 24px;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.greeting {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.actionSection {
+  margin-bottom: 32px;
+}
+
+.ctaButton {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, var(--accent-primary), #005bb5);
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-decoration: none;
+  gap: 16px;
+  box-shadow: 0 8px 24px rgba(10, 132, 255, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ctaButton:active {
+  transform: scale(0.98);
+}
+
+.ctaText {
+  display: flex;
+  flex-direction: column;
+}
+
+.ctaTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.ctaSub {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.mealList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mealCard {
+  background-color: var(--bg-surface-elevated);
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.mealHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.mealName {
+  font-weight: 500;
+  font-size: 16px;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-right: 12px;
+}
+
+.mealCals {
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+.macroDots {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.emptyState {
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 32px;
+  background-color: var(--bg-surface-elevated);
+  border-radius: 16px;
+}
+
+/* Daily Summary */
+.summarySection {
+  margin-bottom: 24px;
+}
+
+.summaryCard {
+  background: linear-gradient(135deg, var(--accent-primary), #005bb5);
+  border: 1px solid var(--border-color);
+  padding: 24px;
+  border-radius: 16px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.summaryMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 16px;
+}
+
+.summaryLabel {
+  font-size: 14px;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.summaryValue {
+  font-size: 36px;
+  font-weight: 800;
+  color: white;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.summaryMacros {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.summaryMacroItem {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.summaryMacroVal {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.summaryMacroLabel {
+  font-size: 12px;
+  opacity: 0.7;
+}

@@ -1,0 +1,116 @@
+.container {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 64px - env(safe-area-inset-bottom));
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.textArea {
+  width: 100%;
+  min-height: 120px;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 16px;
+  padding: 16px;
+  font-size: 16px;
+  resize: none;
+  margin-bottom: 16px;
+}
+
+.textArea:focus {
+  border-color: var(--accent-primary);
+}
+
+.button {
+  width: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: var(--accent-primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: opacity 0.2s ease;
+}
+
+.button:active {
+  opacity: 0.8;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Results section */
+.resultsHeader {
+  margin-top: 32px;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.card {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 8px;
+}
+
+.itemRow:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.itemName {
+  font-weight: 500;
+}
+
+.itemPortion {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.totals {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  color: var(--accent-primary);
+  font-size: 18px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+}
+
+.disclaimer {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 24px;
+  text-align: center;
+}
+
+.error {
+  color: var(--accent-danger);
+  margin-bottom: 16px;
+  font-size: 14px;
+}
